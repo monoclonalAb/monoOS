@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "monoOS",
+    "slug": "monoos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.monoos.app",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "bluetooth-central",
+          "audio"
+        ],
+        "NSBluetoothAlwaysUsageDescription": "monoOS connects to your Even Realities G2 glasses and R1 ring over Bluetooth.",
+        "NSMicrophoneUsageDescription": "monoOS uses the microphone for your voice assistant and audio features.",
+        "NSLocalNetworkUsageDescription": "monoOS can connect to optional local services on your network."
+      }
+    },
+    "android": {
+      "package": "com.monoos.app",
+      "permissions": [
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "@glassly/bluetooth-sdk",
+        {
+          "node": true
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "17.0"
+          },
+          "android": {
+            "minSdkVersion": 28,
+            "packagingOptions": {
+              "pickFirst": [
+                "**/libc++_shared.so",
+                "**/libonnxruntime.so",
+                "**/libonnxruntime4j_jni.so"
+              ]
+            }
+          }
+        }
+      ],
+      "expo-audio"
+    ]
+  }
+}
