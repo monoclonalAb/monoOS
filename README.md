@@ -1,6 +1,6 @@
 # monoOS
 
-personal iPhone companion app for my **Even Realities G3** glasses and **R1** ring, mostly because i have gripes with the ux of the existing app...
+personal iPhone companion app for my **Even Realities G2** glasses and **R1** ring, mostly because i have gripes with the ux of the existing app...
 
 it should run locally on iPhone with Expo (React Native) and `@glassly/bluetooth-sdk` to talk directly to the G2 over Bluetooth. currently, i plan on doing this by flashing the glassly custom firmware to get more functionality compared to stock firmware installed onto the glasses. if i run into enough limitations with the glassly cfw, i'll consider writing my own firmware.
 
